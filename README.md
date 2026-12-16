@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0414-third-maximum-number](https://github.com/akshata-yadav-20/leetcode-submission/tree/master/0414-third-maximum-number) |
 | [0495-teemo-attacking](https://github.com/akshata-yadav-20/leetcode-submission/tree/master/0495-teemo-attacking) |
+| [0497-random-point-in-non-overlapping-rectangles](https://github.com/akshata-yadav-20/leetcode-submission/tree/master/0497-random-point-in-non-overlapping-rectangles) |
 | [1992-find-all-groups-of-farmland](https://github.com/akshata-yadav-20/leetcode-submission/tree/master/1992-find-all-groups-of-farmland) |
 ## Sorting
 |  |
@@ -27,4 +28,28 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1992-find-all-groups-of-farmland](https://github.com/akshata-yadav-20/leetcode-submission/tree/master/1992-find-all-groups-of-farmland) |
+## Math
+|  |
+| ------- |
+| [0497-random-point-in-non-overlapping-rectangles](https://github.com/akshata-yadav-20/leetcode-submission/tree/master/0497-random-point-in-non-overlapping-rectangles) |
+## Binary Search
+|  |
+| ------- |
+| [0497-random-point-in-non-overlapping-rectangles](https://github.com/akshata-yadav-20/leetcode-submission/tree/master/0497-random-point-in-non-overlapping-rectangles) |
+## Reservoir Sampling
+|  |
+| ------- |
+| [0497-random-point-in-non-overlapping-rectangles](https://github.com/akshata-yadav-20/leetcode-submission/tree/master/0497-random-point-in-non-overlapping-rectangles) |
+## Prefix Sum
+|  |
+| ------- |
+| [0497-random-point-in-non-overlapping-rectangles](https://github.com/akshata-yadav-20/leetcode-submission/tree/master/0497-random-point-in-non-overlapping-rectangles) |
+## Ordered Set
+|  |
+| ------- |
+| [0497-random-point-in-non-overlapping-rectangles](https://github.com/akshata-yadav-20/leetcode-submission/tree/master/0497-random-point-in-non-overlapping-rectangles) |
+## Randomized
+|  |
+| ------- |
+| [0497-random-point-in-non-overlapping-rectangles](https://github.com/akshata-yadav-20/leetcode-submission/tree/master/0497-random-point-in-non-overlapping-rectangles) |
 <!---LeetCode Topics End-->
