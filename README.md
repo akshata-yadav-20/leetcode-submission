@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0495-teemo-attacking](https://github.com/akshata-yadav-20/leetcode-submission/tree/master/0495-teemo-attacking) |
 | [0497-random-point-in-non-overlapping-rectangles](https://github.com/akshata-yadav-20/leetcode-submission/tree/master/0497-random-point-in-non-overlapping-rectangles) |
 | [1992-find-all-groups-of-farmland](https://github.com/akshata-yadav-20/leetcode-submission/tree/master/1992-find-all-groups-of-farmland) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/akshata-yadav-20/leetcode-submission/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Sorting
 |  |
 | ------- |
@@ -59,4 +60,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0304-range-sum-query-2d-immutable](https://github.com/akshata-yadav-20/leetcode-submission/tree/master/0304-range-sum-query-2d-immutable) |
+## Enumeration
+|  |
+| ------- |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/akshata-yadav-20/leetcode-submission/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 <!---LeetCode Topics End-->
