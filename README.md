@@ -64,4 +64,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/akshata-yadav-20/leetcode-submission/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
+## Linked List
+|  |
+| ------- |
+| [0021-merge-two-sorted-lists](https://github.com/akshata-yadav-20/leetcode-submission/tree/master/0021-merge-two-sorted-lists) |
+## Recursion
+|  |
+| ------- |
+| [0021-merge-two-sorted-lists](https://github.com/akshata-yadav-20/leetcode-submission/tree/master/0021-merge-two-sorted-lists) |
 <!---LeetCode Topics End-->
