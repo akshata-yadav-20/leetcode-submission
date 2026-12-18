@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0040-combination-sum-ii](https://github.com/akshata-yadav-20/leetcode-submission/tree/master/0040-combination-sum-ii) |
 | [0304-range-sum-query-2d-immutable](https://github.com/akshata-yadav-20/leetcode-submission/tree/master/0304-range-sum-query-2d-immutable) |
 | [0414-third-maximum-number](https://github.com/akshata-yadav-20/leetcode-submission/tree/master/0414-third-maximum-number) |
 | [0495-teemo-attacking](https://github.com/akshata-yadav-20/leetcode-submission/tree/master/0495-teemo-attacking) |
@@ -82,4 +83,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/akshata-yadav-20/leetcode-submission/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Backtracking
+|  |
+| ------- |
+| [0040-combination-sum-ii](https://github.com/akshata-yadav-20/leetcode-submission/tree/master/0040-combination-sum-ii) |
 <!---LeetCode Topics End-->
