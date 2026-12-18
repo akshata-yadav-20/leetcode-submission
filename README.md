@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0495-teemo-attacking](https://github.com/akshata-yadav-20/leetcode-submission/tree/master/0495-teemo-attacking) |
 | [0497-random-point-in-non-overlapping-rectangles](https://github.com/akshata-yadav-20/leetcode-submission/tree/master/0497-random-point-in-non-overlapping-rectangles) |
 | [1992-find-all-groups-of-farmland](https://github.com/akshata-yadav-20/leetcode-submission/tree/master/1992-find-all-groups-of-farmland) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/akshata-yadav-20/leetcode-submission/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/akshata-yadav-20/leetcode-submission/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Sorting
 |  |
@@ -48,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0304-range-sum-query-2d-immutable](https://github.com/akshata-yadav-20/leetcode-submission/tree/master/0304-range-sum-query-2d-immutable) |
 | [0497-random-point-in-non-overlapping-rectangles](https://github.com/akshata-yadav-20/leetcode-submission/tree/master/0497-random-point-in-non-overlapping-rectangles) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/akshata-yadav-20/leetcode-submission/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Ordered Set
 |  |
 | ------- |
@@ -72,4 +74,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/akshata-yadav-20/leetcode-submission/tree/master/0021-merge-two-sorted-lists) |
+## Dynamic Programming
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/akshata-yadav-20/leetcode-submission/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/akshata-yadav-20/leetcode-submission/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
