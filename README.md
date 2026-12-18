@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0040-combination-sum-ii](https://github.com/akshata-yadav-20/leetcode-submission/tree/master/0040-combination-sum-ii) |
+| [0047-permutations-ii](https://github.com/akshata-yadav-20/leetcode-submission/tree/master/0047-permutations-ii) |
 | [0304-range-sum-query-2d-immutable](https://github.com/akshata-yadav-20/leetcode-submission/tree/master/0304-range-sum-query-2d-immutable) |
 | [0414-third-maximum-number](https://github.com/akshata-yadav-20/leetcode-submission/tree/master/0414-third-maximum-number) |
 | [0495-teemo-attacking](https://github.com/akshata-yadav-20/leetcode-submission/tree/master/0495-teemo-attacking) |
@@ -15,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0047-permutations-ii](https://github.com/akshata-yadav-20/leetcode-submission/tree/master/0047-permutations-ii) |
 | [0414-third-maximum-number](https://github.com/akshata-yadav-20/leetcode-submission/tree/master/0414-third-maximum-number) |
 ## Simulation
 |  |
@@ -87,4 +89,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0040-combination-sum-ii](https://github.com/akshata-yadav-20/leetcode-submission/tree/master/0040-combination-sum-ii) |
+| [0047-permutations-ii](https://github.com/akshata-yadav-20/leetcode-submission/tree/master/0047-permutations-ii) |
 <!---LeetCode Topics End-->
